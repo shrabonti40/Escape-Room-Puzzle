@@ -1,8 +1,11 @@
 Escape Room Puzzle
 
 ​Name: Shrabonti Das
+
 Student ID: 11230321234
+
 Course Title: Computer Graphics and Multimedia System
+
 Course Code: CSE 4108 
 
 ​About the Game
@@ -10,6 +13,7 @@ Course Code: CSE 4108
 ​A 2D escape-room puzzle adventure in pure Java (Swing + Java2D). No external libraries, no asset files: all art (rooms, character, UI) and sound are generated procedurally at runtime.
 
 ​Features
+
 ​Feature 1: Semi-realistic illustrated rooms (wood grain, wallpaper, stone, gold trim), dynamic candle/lamp light, moon shaft, dust motes, vignette.
 
 ​Feature 2: Fully animated explorer (head, torso, arms, legs, boots, bag, scarf): idle, 4-direction walk, interact, key-collect, diamond-collect, victory.
